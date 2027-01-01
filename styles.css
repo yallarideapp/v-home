@@ -510,9 +510,12 @@ h3{font-weight:700}
 
 /* the opening: the velvet of the whole screen parts on the logo */
 .opening{--qs:64px;overflow:hidden;transition:opacity .45s ease-in}
-.op-inside{position:absolute;inset:0;background:var(--tint);display:grid;place-items:center;animation:part 1.5s .25s cubic-bezier(.5,0,.35,1) both}
-.op-inside img{width:min(330px,66vw);height:auto;margin-block-end:12vh}
+.op-inside,.op-edge{position:absolute;inset:0;animation:part 1.5s .25s cubic-bezier(.5,0,.35,1) both}
+.op-edge{background:linear-gradient(90deg,#a67e34,#f6e3b5 50%,#a67e34);animation-name:part-edge}
+.op-inside{background:radial-gradient(circle at 50% 44%,#2b221a,#0d0a08 58vmax);display:grid;place-items:center}
+.op-inside img{width:min(400px,80vw,92vh);height:auto;margin-block-end:8vh}
 @keyframes part{from{clip-path:polygon(50% 0,50% 0,50% 0)}to{clip-path:polygon(-60% 0,160% 0,50% 220%)}}
+@keyframes part-edge{from{clip-path:polygon(calc(50% - 5px) 0,calc(50% + 5px) 0,50% 12px)}to{clip-path:polygon(calc(-60% - 5px) 0,calc(160% + 5px) 0,50% calc(220% + 12px))}}
 .op-line{position:absolute;left:calc(50% - 9px);width:18px;background:repeating-linear-gradient(#f0d9a6 0 6px,#7c5e22 6px 7px,#0000 7px 12px) 0 0/9px 12px no-repeat repeat,repeating-linear-gradient(#0000 0 6px,#d9b56b 6px 12px) 9px 0/9px 12px no-repeat repeat}
 .op-line{top:0;height:100%;animation:down 1.5s .25s cubic-bezier(.5,0,.35,1) both}
 .op-pull{position:absolute;left:calc(50% - 17px);top:-6px;width:34px;height:74px;border-radius:5px 5px 17px 17px;background:radial-gradient(circle at 50% 76%,#1f1915 0 6px,#0000 6.5px),linear-gradient(90deg,#a67e34,#f6e3b5 50%,#a67e34);animation:down 1.5s .25s cubic-bezier(.5,0,.35,1) both}
@@ -648,4 +651,4 @@ h3{font-weight:700}
 @media(min-width:900px) and (min-aspect-ratio:1/1){
   .hero{grid-template-columns:minmax(0,.9fr) minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){.op-inside,.op-line,.op-pull,.toast-in,.is-taking{animation:none}.op-line,.op-pull{display:none}}
+@media(prefers-reduced-motion:reduce){.toast-in,.is-taking,.op-inside,.op-edge,.op-line,.op-pull{animation:none}.op-line,.op-pull{display:none}}

@@ -1,0 +1,73 @@
+{
+  "name": "V-Home",
+  "short_name": "V-Home",
+  "description": "V-Home في عمّان، خلدا: تفصيل أطقم كنب وكورنرات وطاولات سفرة ووسط ودريسوار وغرف نوم وخزائن، بأكثر من 30 لون قماش وقواعد ستانلس ستيل، من مصنعه الخاص.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d9b56b",
+  "theme_color": "#d9b56b",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "assets/brand/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "العروض",
+      "url": "./#/offers",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "المنتجات",
+      "url": "./#/shop",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "السلة",
+      "url": "./#/bag",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ]
+}
